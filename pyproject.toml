@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rea-api-mcp"
+version = "0.1.0"
+description = "HAR/mitmproxy capture -> OpenAPI + generated MCP server and typed client (REA-first)"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+dependencies = []
+
+[project.scripts]
+rea-api-mcp = "rea_api_mcp.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["rea_api_mcp*"]
