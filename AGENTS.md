@@ -14,3 +14,6 @@ Generates OpenAPI spec + stdlib Python MCP server/client from captured HTTP (HAR
 ## Subdirectories (2 indexed in tree)
 - `rea_api_mcp/` — Directory with 9 files → [map](<rea_api_mcp/AGENTS.md>)
 - `tests/` — Test suites and fixtures → [map](<tests/AGENTS.md>)
+
+## Not indexed (generated/dependency/private)
+- `.git/`

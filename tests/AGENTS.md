@@ -10,3 +10,5 @@ Test suites and fixtures
 - `AGENTS.md`
 
 ## Subdirectories (0)
+## Not indexed (generated/dependency/private)
+- `__pycache__/`

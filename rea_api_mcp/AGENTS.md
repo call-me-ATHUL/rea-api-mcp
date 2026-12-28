@@ -10,3 +10,5 @@ Directory with 9 files
 - `AGENTS.md`
 
 ## Subdirectories (0)
+## Not indexed (generated/dependency/private)
+- `__pycache__/`
